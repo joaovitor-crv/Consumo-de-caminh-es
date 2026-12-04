@@ -15,3 +15,4 @@ python3 gerar/gerar_relatorio.py --pdf <INDICADOR_CAMINHOES.pdf> --monit <MONIT.
 - `antigo.html` é a versão anterior (excessos de velocidade); `litros.html` é separado. Não apagar.
 - Assinatura: "Desenvolvido por João Vitor - CRV".
 - Depois de mudar `gerar/modelo.html` ou `gerar/gerar_relatorio.py`, regenere, confira no navegador e faça commit e push.
+- Central COA (04/12/2026): o relatório também aparece na Central COA, menu Consumo. Depois de gerar e fazer push aqui, rode `python3 consumo/sincronizar.py caminhoes` dentro de `registro-de-molhagem` e faça commit e push lá (pasta `consumo/caminhoes/`).
